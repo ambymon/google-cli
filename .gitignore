@@ -1,0 +1,15 @@
+# OAuth secrets — NEVER commit these
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# OS
+.DS_Store
